@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:text="Dashboard"
+            android:textColor="#5B5B5B"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="4dp"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/tvTodayEarnings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Today: 0 DH"
+                    android:textSize="18sp"
+                    android:textColor="#2F4042"/>
+
+                <TextView
+                    android:id="@+id/tvWeekEarnings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="This week: 0 DH"
+                    android:textSize="18sp"
+                    android:textColor="#2F4042"
+                    android:layout_marginTop="8dp"/>
+
+                <TextView
+                    android:id="@+id/tvMonthEarnings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="This month: 0 DH"
+                    android:textSize="18sp"
+                    android:textColor="#2F4042"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAddToday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add Today"
+            android:textSize="18sp"
+            android:layout_marginTop="24dp"
+            android:padding="16dp"
+            app:backgroundTint="#02B0C5"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="8dp"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnHistory"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:padding="16dp"
+            android:text="View History"
+            android:textColor="#000000"
+            app:strokeColor="#000000" />
+    </LinearLayout>
+
+</ScrollView>
